@@ -11,37 +11,25 @@ header
     
 }
 
-header h1 {
+header h1 
+{
     text-align: center;
     font-size: 100px;
     font-family: "Limelight", sans-serif;
     font-weight: 10;
 }
 
-header h1 a {
+header h1 a 
+{
     color: black;
     text-decoration: none;
 }
 
 /* NAVIGATION SECTION */
 
-nav a
-{
-    text-align: center;
-    font-size: 50px;
-    text-decoration: none;
-    color: #000;
-
-}
-
-nav a:hover 
-{
-    color: #5a5e59;
-}
-
 nav ul 
 {
-    font-family: "Limelight" , sans-serif;
+    font-family: "Limelight", sans-serif;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -49,7 +37,29 @@ nav ul
     width: 59%;
     margin: 0 auto;
     padding: 65px;
+    position: relative;
 }
+
+nav li:nth-child(2) 
+{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a 
+{
+    text-align: center;
+    font-size: 50px;
+    text-decoration: none;
+    color: #000;
+}
+
+nav a:hover 
+{
+    color: #5a5e59;
+}
+
 
 .nav-background 
 {
@@ -101,7 +111,8 @@ footer::before
 
 /* INDEX PAGE */
 
-.index img {
+.index img 
+{
     display: block;
     margin: 260px auto 0;
 }
@@ -114,7 +125,8 @@ body.index main h2
     font-weight: 10;
 }
 
-body.index main p {
+body.index main p 
+{
     text-align: center;
     max-width: 800px;
     margin: 0 auto;
@@ -122,11 +134,13 @@ body.index main p {
     line-height: 1.6;
 }
 
-.index .portrait {
+.index .portrait 
+{
     box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.5);
 }
 
-.stream-button {
+.stream-button 
+{
     display: block;
     width: fit-content;
     margin: 50px auto;
@@ -141,7 +155,8 @@ body.index main p {
     transition: 0.3s ease;
 }
 
-.stream-button:hover {
+.stream-button:hover
+{
     background-color: black;
     color: #c295bf;
 }
@@ -158,82 +173,96 @@ body.index main p {
     font-weight: 10;
 }
 
-.album-info {
+.album-info 
+{
     display: flex;
     align-items: center;
     gap: 60px;
     padding: 50px;
 }
 
-.album-info img {
+.album-info img 
+{
     width: 40%;
     height: auto;
 }
 
-.album-info p {
+.album-info p 
+{
     width: 60%;
     font-size: 20px;
     line-height: 1.6;
     text-align: left;
 }
 
-.album-info.reverse {
+.album-info.reverse 
+{
     flex-direction: row-reverse;
 }
 
-    .album .tracklist {
+ .album .tracklist 
+{
     max-width: 1000px;
     margin: 0 auto;
     font-size: 30px;
 }
 
-.album .tracklist li {
+.album .tracklist li 
+{
     padding: 25px 0;
     border-bottom: 1px solid black;
 }
 
-.album .tracklist a {
+.album .tracklist a 
+{
     color: black;
     text-decoration: none;
     font-family: "Limelight", sans-serif;
 }
 
 /* Green hover */
-.album .tracklist li:nth-child(odd) a:hover {
+.album .tracklist li:nth-child(odd) a:hover 
+{
     color: #447d3a;
 }
 
 /* Yellow hover */
-.album .tracklist li:nth-child(even) a:hover {
+.album .tracklist li:nth-child(even) a:hover 
+{
     color: #a99134;
 }
 
-.sketch-stack {
+.sketch-stack 
+{
     position: relative;
     width: 80%;
     height: 650px;
     margin: 80px auto;
 }
 
-.sketch-stack img {
+.sketch-stack img 
+{
     position: absolute;
     width: 40%;
     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-.sketch-stack img:nth-child(1) {
+.sketch-stack img:nth-child(1) 
+{
     left: 5%;
     top: 0;
     transform: rotate(-12deg);
 }
 
-.sketch-stack img:nth-child(2) {
+.sketch-stack img:nth-child(2) 
+{
     left: 30%;
     top: 50px;
     transform: rotate(0deg);
 }
 
-.sketch-stack img:nth-child(3) {
+.sketch-stack img:nth-child(3) 
+{
     left: 55%;
     top: 100px;
     transform: rotate(12deg);
@@ -249,7 +278,8 @@ body.index main p {
     font-weight: 10;
 }
 
-.product img {
+.product img 
+{
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
@@ -257,24 +287,28 @@ body.index main p {
     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-.shop-grid {
+.shop-grid 
+{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 60px 40px;
     padding: 50px;
 }
 
-.product {
+.product 
+{
     text-align: center;
 }
 
-.product img {
+.product img 
+{
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
 }
 
-.buy-button {
+.buy-button 
+{
     display: inline-block;
     background-color: #c295bf;
     color: black;
@@ -288,7 +322,8 @@ body.index main p {
     transition: 0.3s ease;
 }
 
-.buy-button:hover {
+.buy-button:hover 
+{
     background-color: black;
     color: #c295bf;
     transform: translateY(-5px);
@@ -296,7 +331,8 @@ body.index main p {
 
 /* Q&A TICKET SIGN-UP SECTION */
 
-.ticket-section {
+.ticket-section 
+{
     background-color: #c499c3;
     max-width: 800px;
     margin: 150px auto;
@@ -307,13 +343,15 @@ body.index main p {
     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
 }
 
-.ticket-section h2 {
+.ticket-section h2 
+{
     font-family: "Limelight", sans-serif;
     font-size: 40px;
     font-weight: 400;
 }
 
-.ticket-form {
+.ticket-form 
+{
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -321,19 +359,22 @@ body.index main p {
     margin: 40px auto 0;
 }
 
-.ticket-form label {
+.ticket-form label 
+{
     font-family: "Limelight", sans-serif;
     font-size: 20px;
 }
 
-.ticket-form input {
+.ticket-form input 
+{
     padding: 20px;
     font-size: 18px;
     border: 2px solid black;
     border-radius: 10px;
 }
 
-.ticket-form button {
+.ticket-form button 
+{
     background-color: black;
     color: #c499c3;
     font-family: "Limelight", sans-serif;
@@ -345,7 +386,8 @@ body.index main p {
     transition: 0.3s ease;
 }
 
-.ticket-form button:hover {
+.ticket-form button:hover 
+{
     background-color: #a99134;
     color: black;
 }
